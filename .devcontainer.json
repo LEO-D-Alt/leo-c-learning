@@ -12,12 +12,10 @@
                 "inferrinizzard.prettier-sql-vscode",
                 "mathematic.vscode-pdf",
                 "ms-azuretools.vscode-docker",
-                "ms-ceintl.vscode-language-pack-bg",
                 "ms-ceintl.vscode-language-pack-cs",
                 "ms-ceintl.vscode-language-pack-de",
                 "ms-ceintl.vscode-language-pack-es",
                 "ms-ceintl.vscode-language-pack-fr",
-                "ms-ceintl.vscode-language-pack-hu",
                 "ms-ceintl.vscode-language-pack-it",
                 "ms-ceintl.vscode-language-pack-ja",
                 "ms-ceintl.vscode-language-pack-ko",
@@ -52,6 +50,7 @@
                 "C_Cpp.enhancedColorization": "enabled",
                 "C_Cpp.errorSquiggles": "disabled",
                 "C_Cpp.formatting": "clangFormat",
+                "chat.disableAIFeatures": true,
                 "cs50.watchPorts": [
                     5000,
                     8080,
@@ -67,7 +66,7 @@
                 "editor.foldingHighlight": false,
                 "editor.formatOnSave": false,
                 "editor.guides.indentation": false,
-                "editor.hover.enabled": false,
+                "editor.hover.enabled": "off",
                 "editor.lightbulb.enabled": "off",
                 "editor.matchBrackets": "never",
                 "editor.minimap.enabled": false,
@@ -101,7 +100,7 @@
                     "Codeium.codeium",
                     "Codeium.codeium-enterprise-updater",
                     "github.copilot",
-                    "github.copilot-nightly",
+                    "GitHub.copilot-chat",
                     "ms-toolsai.vscode-jupyter-cell-tags",
                     "tabnine.tabnine-vscode"
                 ],
@@ -133,7 +132,7 @@
                 "html.suggest.html5": false,
                 "java.configuration.runtimes": [
                     {
-                        "name": "JavaSE-23",
+                        "name": "JavaSE-24",
                         "path": "/opt/jdk",
                         "default": true
                     }
@@ -141,18 +140,38 @@
                 "java.debug.settings.enableRunDebugCodeLens": false,
                 "java.inlayHints.parameterNames.enabled": "none",
                 "java.server.launchMode": "Standard",
-                "javascript.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": false,
-                "javascript.suggest.enabled": false,
-                "javascript.validate.enable": false,
+                "js/ts.format.insertSpaceAfterFunctionKeywordForAnonymousFunctions": false,
+                "js/ts.suggest.enabled": false,
+                "js/ts.validate.enabled": false,
                 "Prettier-SQL.keywordCase": "upper",
                 "problems.decorations.enabled": false,
                 "problems.visibility": false,
                 "python.terminal.executeInFileDir": true,
+                "python.terminal.shellIntegration.enabled": false,
                 "remote.autoForwardPorts": true,
-                "remote.autoForwardPortsFallback": 0,
                 "remote.autoForwardPortsSource": "process",
                 "remote.otherPortsAttributes": {
-                    "onAutoForward": "silent"
+                    "onAutoForward": "ignore"
+                },
+                "remote.portsAttributes": {
+                    "5000": {
+                        "onAutoForward": "silent"
+                    },
+                    "5900": {
+                        "onAutoForward": "silent"
+                    },
+                    "6081": {
+                        "onAutoForward": "silent"
+                    },
+                    "8080": {
+                        "onAutoForward": "silent"
+                    },
+                    "8082": {
+                        "onAutoForward": "silent"
+                    },
+                    "8787": {
+                        "onAutoForward": "silent"
+                    }
                 },
                 "scm.countBadge": "off",
                 "terminal.integrated.commandsToSkipShell": [
@@ -205,6 +224,7 @@
                 },
                 "workbench.editor.closeOnFileDelete": true,
                 "workbench.editor.enablePreview": false,
+                "workbench.editor.labelFormat": "medium",
                 "workbench.editorAssociations": {
                     "*.wav": "vscode.audioPreview"
                 },
@@ -227,7 +247,7 @@
         8082,
         8787
     ],
-    "image": "ghcr.io/cs50/codespace:2c2204c435e1ccbcabd29addd2c12f0aedde224f",
+    "image": "ghcr.io/cs50/codespace:ba09a2450e8c0cc58e75c1fa48efb5e9f29fb5b2",
     "mounts": [
         {
             "source": "/var/run/docker.sock",
